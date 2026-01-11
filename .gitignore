@@ -1,0 +1,71 @@
+############################
+# Root level
+############################
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.env
+.env.*
+!.env.example
+
+############################
+# OS / Editor
+############################
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+############################
+# Next.js (chat-frontend)
+############################
+chat-frontend/node_modules/
+chat-frontend/.next/
+chat-frontend/out/
+chat-frontend/build/
+chat-frontend/.env
+chat-frontend/.env.*
+chat-frontend/.vercel
+
+############################
+# Backend (chat-backend)
+############################
+chat-backend/node_modules/
+chat-backend/dist/
+chat-backend/build/
+chat-backend/.env
+chat-backend/.env.*
+chat-backend/logs/
+chat-backend/*.log
+
+############################
+# Socket server
+############################
+socket/node_modules/
+socket/dist/
+socket/build/
+socket/.env
+socket/.env.*
+socket/logs/
+socket/*.log
+
+############################
+# TypeScript
+############################
+*.tsbuildinfo
+
+############################
+# Testing / Coverage
+############################
+coverage/
+.nyc_output/
+
+############################
+# Misc
+############################
+*.pem
+*.key
